@@ -12,7 +12,7 @@ repositories {
 
 dependencies { 
     // Target changed to 1.21.11
-    compileOnly 'io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT'
+    compileOnly 'io.papermc.paper:paper-api:26.2.build.112-stable'
 
     testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
 }
